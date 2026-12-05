@@ -1,0 +1,85 @@
+header {
+  background-color: blueviolet;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+}
+
+.hero-section {
+  margin-top: 100px;
+}
+
+.nav-link {
+  display: flex;
+  flex-direction: row;
+  gap: 50px;
+  justify-content: center;
+  padding-bottom: 30px;
+}
+
+.nav-link a {
+  text-decoration: none;
+  color: black;
+}
+
+.hero-section {
+  background-color: black;
+}
+
+h2 {
+  display: flex;
+  color: azure;
+  justify-content: center;
+}
+
+.hero-section p {
+  color: azure;
+}
+
+.hero-btn {
+  display: flex;
+  background-color: blueviolet;
+  border-radius: 5px;
+  justify-content: center;
+  margin-bottom: 20px;
+}
+
+img {
+  width: 300px;
+  height: 200px;
+}
+
+.card {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  background-color: blueviolet;
+}
+
+div {
+  border: 2px solid black;
+  border-radius: 5px;
+}
+
+button {
+  display: flex;
+  justify-content: center;
+  background-color: black;
+  color: white;
+  border-radius: 5px;
+}
+
+.contact {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  background-color: blue;
+}
+
+div:hover {
+  transform: scale(1.02);
+}
+
+.contact h2 {
+  text-align: center;
+  grid-column: 1/3;
+}
